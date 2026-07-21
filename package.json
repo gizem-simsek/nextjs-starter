@@ -5,7 +5,7 @@
   "description": "An opinionated Next.js foundation with typed architecture, accessible components, and production-ready defaults.",
   "license": "MIT",
   "engines": {
-    "node": ">=22.0.0"
+    "node": "22.x"
   },
   "packageManager": "pnpm@11.15.1",
   "scripts": {
