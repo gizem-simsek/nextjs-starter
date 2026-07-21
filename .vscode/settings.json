@@ -1,0 +1,8 @@
+{
+  // Teach the built-in CSS language server Tailwind v4 at-rules
+  // (@theme, @custom-variant, @apply, ...) so validation stays on
+  // without false "Unknown at rule" errors.
+  "css.customData": [".vscode/tailwind.css-data.json"],
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true
+}

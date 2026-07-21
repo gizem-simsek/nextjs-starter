@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# build
+.next/
+out/
+build/
+dist/
+.swc/
+tsconfig.tsbuildinfo
+
+# test
+coverage/
+
+# .env files
+.env*
+!.env.example
